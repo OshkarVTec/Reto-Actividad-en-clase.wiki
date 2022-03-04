@@ -10,7 +10,7 @@ En presente reporte se describe la actividad de movimiento de un objeto. El cód
 El código se compone de 2 funciones principales: setup, que se ejecuta una vez; y draw, que se ejecuta en un ciclo infinito mientras se ejecuta el programa.
 
 En el setup se declara el color del fondo inicial, el tamaño de la pantalla y el grosor de las líneas. Además se crea un objeto de tipo myCharacter, con sus atributos correspondientes.
-`c
+```c
 Character myCharacter;
 
 
@@ -20,7 +20,7 @@ void setup(){
    strokeWeight(4);
    myCharacter = new Character(color(200),340,340,5);
  }
-`
+```
 En la función draw se dibuja la figura con un método del objeto. Se llama a un método diferente para mover el objeto, que depende de la tecla que se presiona.
 
 '''c
